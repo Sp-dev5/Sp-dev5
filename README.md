@@ -1,16 +1,23 @@
-## Hi there 👋
+# Shaivi Prasad
 
-<!--
-**Sp-dev5/Sp-dev5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE (AI/ML) student at SRM Institute of Science and Technology, Chennai. Graduating May 2029. I am looking for a summer 2027 internship in backend and AI engineering.
 
-Here are some ideas to get you started:
+## What I am building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**LeadSage** is a sales prospecting agent that runs on local LLMs. It researches companies, scores them against your ideal customer with a quote behind every reason, and drafts source-checked emails that a person approves before anything is sent. Python, FastAPI, SQLite, no paid APIs.
+
+[Overview and demo](https://github.com/Sp-dev5/LeadSage-overview) | [Portfolio site](https://sp-dev5.github.io)
+
+## Team projects
+
+[HireSense](https://github.com/Akshat-Tiwari69/HireSense): AI-enabled recruitment platform built for the SRM hackathon with two teammates. I built the frontend.
+
+[Trace](https://github.com/Akshat-Tiwari69/Trace): satellite road network extraction and resilience-aware routing for critical infrastructure analysis.
+
+## Stack
+
+Python, FastAPI, Flask, SQLite, React, JavaScript, Tailwind CSS, Git.
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/shaivi-prasad-6074bb222) | [Portfolio](https://sp-dev5.github.io)
