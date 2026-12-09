@@ -11,7 +11,7 @@ Looking for a summer 2027 internship.
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Sp-dev5/LeadSage-overview/main/docs/images/demo.gif" width="720" alt="LeadSage scoring three companies, drafting a cited email, and waiting for approval">
+<a href="https://github.com/Sp-dev5/LeadSage-overview"><img src="https://raw.githubusercontent.com/Sp-dev5/LeadSage-overview/main/docs/images/leads.webp" width="720" alt="LeadSage leads screen: three companies scored against an ideal customer, with the quote behind each score"></a>
 </p>
 
 ## Building: LeadSage
